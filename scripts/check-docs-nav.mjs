@@ -1,4 +1,4 @@
-// 文档站导航规范校验：标准来源 playbook fxri-docs-profile 0.1.0
+// 文档站导航规范校验：标准来源 playbook fxri-docs-profile 0.1.1
 // 规则：顶栏不超过 5 项、首项快速开始、末项帮助、帮助含常见问题与更新日志、一级项与侧栏分组名不超过 4 个汉字、404 页存在
 // 体量告警：单页超过 300 行（排除 changelog.md）只提示不阻断
 import { existsSync, readFileSync, readdirSync } from "node:fs"
