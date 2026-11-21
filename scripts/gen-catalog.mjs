@@ -106,6 +106,7 @@ const SIDEBAR_TAIL = [
   {
     text: "升级",
     items: [
+      { text: "0.1.14 迁移", link: "/migrations/0.1.14" },
       { text: "0.1.13 迁移", link: "/migrations/0.1.13" },
       { text: "0.1.12 迁移", link: "/migrations/0.1.12" },
     ],
