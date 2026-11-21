@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "playbook",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "skills": [
     {
       "name": "fxri-code-profile-web",
