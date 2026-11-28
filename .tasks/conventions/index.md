@@ -24,6 +24,8 @@
 | C-6 | 分层与按需取用 | 写技能时：正文只放原则，组件与工具细节进适配表；每条带适用前提与跳出口径，不得要求新建替代物 | common | [common.md](./common.md) |
 | C-7 | 描述与触发 | 写技能描述时：按域准入四段式（域定义 / 准入 / 退出 / 唯一排除），准入含用户未点名但交付落域的情形，排除 ≤1；依赖缺失的跳过声明写正文 | common | [common.md](./common.md) |
 | C-8 | 破坏性变更须附迁移说明 | 改名 / 改归属 / 改字段 / 调目录时：同批新增 `docs/migrations/<版本>.md`，含对照表、升级动作、下游提示 | common | [common.md](./common.md) |
+| C-9 | 单一真源 | 写技能清单与版本时：只以 `skills.json` 为真源，目录页由 `pnpm catalog` 生成、不手改 | common | [common.md](./common.md)、`scripts/gen-catalog.mjs` |
+| C-10 | 多方一致 | 改技能时：清单、frontmatter、正文版本行与 references 可达四者一致，由 `validate.mjs` 与 `catalog:check` 守护 | common | [common.md](./common.md)、`scripts/validate.mjs` |
 
 ## 三、用法说明
 
