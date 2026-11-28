@@ -31,6 +31,22 @@ pnpm dlx skills add fxri-net/playbook --global
 toolkit skill install --source ./playbook --skills fxri-code-profile-web --agent canonical
 ```
 
+按项目形态选一组即可，不必全装：
+
+| 项目形态 | 建议技能 |
+| --- | --- |
+| 只写前端页面 | 前端通用规范 |
+| Vue 3 项目 | 前端通用规范 + Vue 3 规范 |
+| 按设计稿还原页面 | 按设计稿还原规范 |
+| 需要对接接口并展示数据 | 接口契约与数据展示 |
+| 维护构建与质量门 | 构建与质量门 |
+| 跨语言架构评审 | 跨语言编码原则 |
+
+## 验证生效
+
+安装后在 agent 里提一个落在技能域的问题（如「这个 Vue 组件的状态怎么分」），技能应被加载；
+也可用 `toolkit skill status` 查看已安装技能与其版本。
+
 ## 更新与清理
 
 ```bash
