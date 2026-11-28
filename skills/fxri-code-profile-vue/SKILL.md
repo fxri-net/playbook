@@ -1,9 +1,9 @@
 ---
 name: fxri-code-profile-vue
-description: Vue 3 前端规范：按项目 .prettierrc 格式化且不硬编码引号/分号/行宽；状态三分类（enums / datas 用 reactive，elems 用普通对象）；Defines + AxiosParse；工具 / 服务文件、SFC 三块与 script setup 内部顺序；固定前置注释、@file 与 JSDoc；组件 ref 片段感知、defineExpose 用 getter、数据源驱动容器须传数据源、表单与状态机写法。适用于编写或评审 Vue 组件、组织脚本结构、按设计稿实现页面；共享工具前缀、逐变量注释、函数排序与效果图识别见 fxri-code-profile-web。
+description: Vue 3 规范：按项目 .prettierrc 格式化且不硬编码引号 / 分号 / 行宽；状态三分类（enums / datas 用 reactive，elems 用普通对象）；Defines + AxiosParse；工具与服务文件、SFC 三块与 script setup 顺序；固定前置注释、@file 与 JSDoc；组件 ref 片段感知、defineExpose 用 getter、数据源驱动容器、表单与状态机。只要本次写或评审 Vue 3 代码，就加载；用户没点名 Vue 规范也算。进入后按规则取用，其他框架则直接退出。唯一不覆盖：非 Vue 框架与共享前端约定（见前端通用规范）。
 license: MIT
 metadata:
-  version: "0.1.4"
+  version: "0.1.5"
   tier: optional
   scope: [vue]
   triggers: ["Vue 规范", "状态三分类", "enums datas elems", "Defines", "AxiosParse", "SFC 顺序", "script setup 顺序", "固定前置注释", "JSDoc", "prettier 格式化", "组件 ref", "defineExpose", "列表容器数据源", "表单状态机"]
@@ -16,7 +16,7 @@ metadata:
 
 # Vue 前端规范
 
-> 本技能版本 0.1.4（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致即说明会话上下文已过期。
+> 本技能版本 0.1.5（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致即说明会话上下文已过期。
 
 ## 何时使用
 
