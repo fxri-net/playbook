@@ -61,7 +61,7 @@ export function buildSidebar(manifest, categories) {
     sidebar.push({
       text: labelOf.get(id) ?? id,
       collapsed: false,
-      items: skills.map((skill) => ({ text: skill.title, link: `/skills/${skill.name}/` })),
+      items: skills.map((skill) => ({ text: skill.title, link: `/skills/${skill.name}` })),
     })
   }
   return sidebar

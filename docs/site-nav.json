@@ -55,27 +55,27 @@
       "items": [
         {
           "text": "构建与质量规范",
-          "link": "/skills/fxri-code-profile-build/"
+          "link": "/skills/fxri-code-profile-build"
         },
         {
           "text": "编码核心规范",
-          "link": "/skills/fxri-code-profile-core/"
+          "link": "/skills/fxri-code-profile-core"
         },
         {
           "text": "接口契约与数据展示规范",
-          "link": "/skills/fxri-code-profile-display/"
+          "link": "/skills/fxri-code-profile-display"
         },
         {
           "text": "设计还原规范",
-          "link": "/skills/fxri-code-profile-restore/"
+          "link": "/skills/fxri-code-profile-restore"
         },
         {
           "text": "Vue 前端规范",
-          "link": "/skills/fxri-code-profile-vue/"
+          "link": "/skills/fxri-code-profile-vue"
         },
         {
           "text": "前端通用规范",
-          "link": "/skills/fxri-code-profile-web/"
+          "link": "/skills/fxri-code-profile-web"
         }
       ]
     },

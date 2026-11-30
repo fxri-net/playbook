@@ -17,7 +17,7 @@ const steps = [
   { label: "文档站导航规范（分类 / 命名 / 顶栏）", command: process.execPath, args: ["scripts/toolkit.mjs", "docs", "nav", "check"] },
   { label: "文档站标题与索引一致", command: process.execPath, args: ["scripts/toolkit.mjs", "docs", "titles", "check"] },
   { label: "文档站构建（含死链检查）", command: "pnpm", args: ["docs:build"], shell: isWindows },
-  { label: "文档站产物（404 排除站点地图与搜索索引）", command: process.execPath, args: ["scripts/toolkit.mjs", "docs", "dist", "check"] },
+  { label: "文档站全量校验（主题 / 导航 / 产物 / 标题）", command: process.execPath, args: ["scripts/toolkit.mjs", "docs", "check"] },
 ]
 
 const failures = []

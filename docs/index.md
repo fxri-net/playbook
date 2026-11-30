@@ -19,21 +19,33 @@ features:
   - icon: 🧩
     title: 按需加载
     details: 每个技能独立目录，agent 只加载触发到的正文，不常驻上下文。
+    link: /catalog
+    linkText: 查看技能目录
   - icon: 🧱
     title: 组合而非重复
     details: 通用原则落在档案，语言与框架差异单独成技能，用 requires 组合。
+    link: /profiles
+    linkText: 查看档案
   - icon: ✅
     title: 可校验
     details: 结构、命名、体积、技能标识、版本递增与变更集都有脚本门禁。
+    link: /contributing
+    linkText: 查看贡献指南
   - icon: 🏷️
     title: 版本可追溯
     details: 每个技能在 frontmatter 与正文首部双写版本号，能力级变化由变更集记录。
+    link: /changelog
+    linkText: 查看更新日志
   - icon: 🗂️
     title: 分类可扩展
     details: categories.json 维护分类字典，新增语言或框架按分类落位，不挤进通用档案。
+    link: /categories
+    linkText: 查看分类说明
   - icon: 🔗
     title: 可一键分发
     details: 技能可独立使用，也可作为外部来源交给 @fxri/toolkit 分发；真源在本仓 skills/，按版本标签取用。
+    link: /quick-start
+    linkText: 查看快速开始
 ---
 
 ## 30 秒上手
