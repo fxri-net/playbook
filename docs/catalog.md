@@ -10,9 +10,9 @@ title: 技能目录
 
 | 技能 | 类型 | 说明 |
 | --- | --- | --- |
-| `fxri-code-profile-build` | profile | 构建与质量门：告警按来源归属治理、barrel 成员不得回引自身、质量门零告警阻断、门禁按改动面裁剪、接口契约生成优先且生成物不手改。 |
-| `fxri-code-profile-core` | profile | 跨语言 / 跨端的编码核心原则：契约、真源、交互基座、展示基建与输出通道统一，入口数量与批量默认值按场景取舍，表达细节从权；含从权前提与双侧反例。 |
-| `fxri-code-profile-display` | profile | 接口契约与数据展示：码值映射可读文本、字典型选项取后端字典来源、契约落差先确认口径、运行期不符契约不自行适配、响应信封以运行时为准。 |
-| `fxri-code-profile-restore` | profile | 按设计稿还原界面：素材分工与字段口径、标注直读与位图佐证、整图切片透明热区、内容文本可读下限、切片获取与平台可用态判定、固定视口实测。 |
-| `fxri-code-profile-vue` | profile | Vue 3 规范：格式化、状态三分类、Defines + AxiosParse、文件与 SFC 顺序、@file / 固定注释 / JSDoc，以及组件 ref 片段感知、defineExpose 用 getter、数据源驱动容器与表单状态机。 |
-| `fxri-code-profile-web` | profile | 与语言、框架无关的前端通用写法：共享工具前缀、逐变量注释、注释讲为什么、用词统一、函数名排序、设计稿识别，以及大整数、运行期取值、失败提示、浮层让位、可选链、死样式、根地址、间距、图标与 SDK。 |
+| `fxri-code-profile-build` | profile | 构建与质量规范：构建告警、barrel 依赖、质量门与接口契约生成的治理口径，覆盖分源治理、断边核验、零告警阻断、改动面裁剪与生成物不手改。 |
+| `fxri-code-profile-core` | profile | 跨语言 / 跨端的编码核心原则：判断哪些必须统一、哪些可按场景取舍，覆盖架构边界、基座复用、入口收敛与批量默认值，含从权前提与双侧反例。 |
+| `fxri-code-profile-display` | profile | 把接口数据呈现到界面：码值映射、选项来源与契约口径的承载口径，覆盖原值兜底、字典来源确认、契约落差确认、运行期不符契约与响应信封。 |
+| `fxri-code-profile-restore` | profile | 按设计稿实现或核对页面：取值依据、素材来源与还原程度的操作口径，覆盖标注直读、位图佐证、整图切片热区、可读下限、切片获取与视口实测。 |
+| `fxri-code-profile-vue` | profile | Vue 3 工程里组件、脚本、注释与状态组织的落地写法：格式化、状态三分类、Defines 与 AxiosParse、文件与 SFC 顺序、固定注释与 JSDoc，以及 ref 片段感知、getter 暴露、数据源容器与表单状态机。 |
+| `fxri-code-profile-web` | profile | 与语言、框架无关的前端通用写法：覆盖注释、命名、取数、布局与资源使用等跨框架共性写法，组件与工具的具体形态见 references。 |

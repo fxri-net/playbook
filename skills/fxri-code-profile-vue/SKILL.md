@@ -1,9 +1,9 @@
 ---
 name: fxri-code-profile-vue
-description: Vue 3 规范：按项目 .prettierrc 格式化且不硬编码引号 / 分号 / 行宽；状态三分类（enums / datas 用 reactive，elems 用普通对象）；Defines + AxiosParse；工具与服务文件、SFC 三块与 script setup 顺序；固定前置注释、@file 与 JSDoc；组件 ref 片段感知、defineExpose 用 getter、数据源驱动容器、表单与状态机。只要本次写或评审 Vue 3 代码，就默认加载；用户没点名 Vue 规范也算。进入后按规则取用，其他框架则直接退出。唯一不覆盖：非 Vue 框架与共享前端约定。
+description: Vue 3 规范：Vue 3 工程里组件、脚本、注释与状态组织的落地写法。只要本次编写或评审 Vue 3 代码，就默认加载；用户没点名 Vue 规范也算。进入后按首屏分诊取用，没有对应条款直接退出，不必读完。唯一不覆盖：共享前端约定（见 `fxri-code-profile-web`）。
 license: MIT
 metadata:
-  version: "0.1.6"
+  version: "0.1.7"
   tier: optional
   scope: [vue]
   triggers: ["Vue 规范", "状态三分类", "enums datas elems", "Defines", "AxiosParse", "SFC 顺序", "script setup 顺序", "固定前置注释", "JSDoc", "prettier 格式化", "组件 ref", "defineExpose", "列表容器数据源", "表单状态机"]
@@ -16,31 +16,42 @@ metadata:
 
 # Vue 前端规范
 
-> 本技能版本 0.1.6（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致即说明会话上下文已过期。
+> 本技能版本 0.1.7（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致即说明会话上下文已过期。
 
-## 何时使用
+Vue 3 的落地写法：负责组件、脚本、注释与状态组织，共享前端约定由 `fxri-code-profile-web` 承接。
 
-- 编写或评审 Vue 组件、组织 `<script setup>` 结构
-- 处理状态三分类、Defines、AxiosParse 与接口类型
-- 统一 SFC、工具文件、注释与 JSDoc 的具体写法
-- 处理组件 ref、对外暴露数据、数据源驱动容器与表单状态机
+## 分诊
 
-通用规则（共享工具前缀、逐变量注释、行内讲为什么、用词统一、函数名排序、效果图识别）见 `fxri-code-profile-web`，本技能不重复。
-第 6 条起部分规则标注「适用前提」与「项目无对应物」两段（如第 6、8 条），前提不成立即整条跳过，未标注者为通用要求；组件与工具形态见 [适配表](./references/adapters.md)。
+| 你在做什么 | 读哪节 |
+| --- | --- |
+| 对齐项目的格式化配置 | 「规则」1 |
+| 决定状态放 enums、datas 还是 elems | 「规则」2 |
+| 定义接口类型、引用 Defines | 「规则」3 |
+| 安排工具文件、SFC 与 `<script setup>` 的顺序 | 「规则」4 |
+| 写固定注释与 JSDoc | 「规则」5 |
+| 通过组件 ref 查询 DOM | 「规则」6 |
+| 对外暴露响应式数据 | 「规则」7 |
+| 接入数据源驱动的列表容器 | 「规则」8 |
+| 写表单与状态机页面 | 「规则」9 |
+| 评审前逐项核对 | 「检查清单」 |
+
+以上没有对应行，或本次写的不是 Vue 代码时，直接退出，不必读完。共享前端约定（共享工具前缀、逐变量注释、行内讲为什么、用词统一、函数名排序、效果图识别）见 `fxri-code-profile-web`，本技能不重复；组件与工具形态见 [适配表](./references/adapters.md)。
+
+第 6 条起部分规则标注「适用前提」与「项目无对应物」两段（如第 6、8 条），前提不成立即整条跳过，未标注者为通用要求。
 
 ## 规则
 
 ### 1. 格式化
 
 - **要求**：按项目实际的 `.prettierrc`（或等价配置）执行。
-- **做法**：引号、分号、行尾逗号、行宽等以项目现行为准；例如项目配置为双引号 / 无分号 / 行尾全加逗号 / 行宽 160，就按该配置写。
+- **做法**：引号、分号、行尾逗号、行宽等以项目现行为准；例如项目配置为双引号、不加分号、行尾全加逗号、行宽 160，就按该配置写。
 - **反例**：不看项目配置，强行统一为单引号、加分号或固定行宽。
 
 ### 2. 状态三分类
 
 - **enums**：枚举字典集合，用 `reactive` 包裹；注释固定为 `/** 枚举集合 */`。
 - **datas**：响应式状态数据集合，用 `reactive` 包裹；注释固定为 `/** 数据集合 */`。
-- **elems**：UI 组件引用 + 不应被双向绑定的数据 / 模型，用普通对象（非响应式）；注释固定为 `/** 元素集合 */`。
+- **elems**：UI 组件引用 + 不应被双向绑定的数据与模型，用普通对象（非响应式）；注释固定为 `/** 元素集合 */`。
 - **归属规则**：所有枚举必须放 `enums`（除非放进去会报错）；所有变量必须放 `datas`（除非放进去会报错）；`elems` 主要放 UI 组件引用，以及不应被双向绑定的数据和模型。
 - **注释**：三个集合内每个变量单独简短注释（逐变量注释的通用要求见 `fxri-code-profile-web`）。
 - **适用条件**：该结构只在业务代码「支持且有」的情况下要求；不支持或没有时不强制生成。
@@ -48,13 +59,13 @@ metadata:
 ### 3. Defines + AxiosParse
 
 - **要求**：`Defines` 做干净的定义，放在文件顶部。
-- **做法**：存在 `AxiosParse` 时优先用它解析接口类型；业务代码通过 `Defines["base"]["param"]`、`Defines["base"]["data"]` 这类方式引用。
+- **做法**：存在 `AxiosParse` 时默认用它解析接口类型；业务代码通过 `Defines["base"]["param"]`、`Defines["base"]["data"]` 这类方式引用。
 - **反例**：在业务代码里重复手写接口结构，或把 `Defines` 定义散落在文件中部。
 
 ### 4. 顺序
 
-- **工具 / 服务文件**：`imports → 类型定义 → 常量 → 函数 → 导出`；函数名按英文首字母排序（排序规则见 `fxri-code-profile-web`）。
-- **组件 SFC 三块**：`<script setup lang="ts"> → <template> → <style scoped lang="scss">`。这只是举例：语言为 `js/tsx/jsx` 或无 `scoped` 时不做强制，`template` / `style` 同理；仅当与项目实际写法完全一致时，按项目内的配置项顺序执行。
+- **工具文件与服务文件**：`imports → 类型定义 → 常量 → 函数 → 导出`；函数名按英文首字母排序（排序规则见 `fxri-code-profile-web`）。
+- **组件 SFC 三块**：`<script setup lang="ts"> → <template> → <style scoped lang="scss">`。这只是举例：语言为 `js`、`tsx` 或 `jsx`，或没有 `scoped` 时不做强制，`template` 与 `style` 同理；仅当与项目实际写法完全一致时，按项目内的配置项顺序执行。
 - **`<script setup>` 内部**：通用顺序为 `imports → defineOptions → interface Defines → enums → elems → datas → 函数`；不通用时按项目实际情况灵活调整。
 - **固定注释**：`defineOptions` 的注释固定为 `/** 派发选项 */`；`interface Defines` 的注释固定为 `/** 定义集合 */`。
 
@@ -90,11 +101,11 @@ metadata:
 
 ## 检查清单
 
-- [ ] 格式化按项目 `.prettierrc`，未硬编码引号 / 分号 / 行宽
+- [ ] 格式化按项目 `.prettierrc`，未硬编码引号、分号与行宽
 - [ ] 状态三分类归属正确，三集合固定注释齐全
 - [ ] 集合内变量有独立注释
-- [ ] `Defines` 置顶，接口类型优先经 `AxiosParse` 解析
-- [ ] 工具文件与 SFC / `<script setup>` 顺序符合项目实际写法
+- [ ] `Defines` 置顶，接口类型默认经 `AxiosParse` 解析
+- [ ] 工具文件、SFC 与 `<script setup>` 的顺序符合项目实际写法
 - [ ] `defineOptions` 与 `interface Defines` 固定注释齐全
 - [ ] 新文件未添加 `@file`，既有 `@file` 未改动
 - [ ] 公共函数 JSDoc 参数顺序与实际一致
