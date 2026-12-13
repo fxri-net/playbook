@@ -8,6 +8,9 @@
 .toolkit/*.bak
 .toolkitrc.local.json
 .toolkitrc.*.bak
+.tmp-*
+# 第三方工具的本机运行态目录（缓存、记忆等，仅本机有效，不入库）
+.workbuddy/memory/
 
 # 通用忽略
 node_modules/
@@ -17,3 +20,8 @@ coverage/
 dist/
 .vitepress/cache/
 .vitepress/dist/
+
+# @fxri/toolkit docs 忽略片段（VitePress 运行态，不入库）
+docs/.vitepress/cache
+docs/.vitepress/dist
+docs/.vitepress/.temp

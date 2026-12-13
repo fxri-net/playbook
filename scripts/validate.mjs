@@ -353,7 +353,7 @@ if (!existsSync(conventionsIndex)) {
   fail(".tasks/conventions/index.md", "缺少规范载体索引")
 } else {
   const index = readFileSync(conventionsIndex, "utf8")
-  if (!index.includes("<!-- toolkit-conventions: v3 -->")) fail(".tasks/conventions/index.md", "缺少 v3 形态标记")
+  if (!/<!--\s*toolkit-conventions:\s*v3(?:\.0)?\s*-->/.test(index)) fail(".tasks/conventions/index.md", "缺少 v3 形态标记")
   for (const id of ["C-1", "C-2"]) {
     if (!index.includes(`| ${id} |`)) fail(".tasks/conventions/index.md", `缺少规范 ${id}`)
   }
