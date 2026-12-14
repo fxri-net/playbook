@@ -1,7 +1,7 @@
 import { defineConfig } from "vitepress"
 import siteNav from "../site-nav.json"
 import { fxriMarkdownTables } from "./theme/markdown-tables"
-import { widthInitHeadEntry } from "./theme/width-init"
+import { DEFAULT_WIDTH, widthInitHeadEntry } from "./theme/width-init"
 
 // 导航与侧栏由 scripts/gen-catalog.mjs 生成到 docs/site-nav.json（含技能分组），此处只做引用展开
 
@@ -44,6 +44,8 @@ export default defineConfig({
     transformItems: (items) => items.filter((item) => !/(^|\/)404(\.html)?$/.test(item.url)),
   },
   themeConfig: {
+    // 站点默认宽度：与 width-init 首帧脚本同一份真源，宽度偏好开关据此回落
+    fxri: { defaultWidth: DEFAULT_WIDTH },
     // 导航栏 logo（字符串路径由 VitePress 自动拼接 base 前缀）
     logo: "/logo.png",
     nav: siteNav.nav,
