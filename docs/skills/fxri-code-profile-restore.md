@@ -4,9 +4,9 @@ title: 设计还原规范
 
 # 设计还原规范
 
-> 技能：`fxri-code-profile-restore`　类型：profile　版本：0.1.6
+> 技能：`fxri-code-profile-restore`　类型：profile　版本：0.1.7
 
-> 本技能版本 0.1.6（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致即说明会话上下文已过期。
+> 本技能版本 0.1.7（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
 
 按设计稿实现或核对页面：确定取值依据、素材来源与还原程度的操作规范。
 
@@ -31,7 +31,7 @@ title: 设计还原规范
 
 ## 通用说明
 
-多数规则标注「适用前提」与「项目无对应物」两段，前提不成立、或项目里没有对应组件与工具时整条跳过，未标注者为通用要求；不要求为满足规则新建替代物。具体组件名、平台名与工具命令见 [适配表](https://github.com/fxri-net/playbook/blob/main/skills/fxri-code-profile-restore/./references/adapters.md)，示例与反例见 [原则示例](https://github.com/fxri-net/playbook/blob/main/skills/fxri-code-profile-restore/./references/principles.md)。
+多数规则标注「适用前提」与「项目无对应物」两段，前提不成立、或项目里没有对应组件与工具时整条跳过，未标注者为通用要求；不要求为满足规则新建替代物。具体组件名、平台名与工具命令见 [适配表](https://github.com/fxri-net/playbook/blob/main/skills/fxri-code-profile-restore/./references/adapters.md)，示例与反例见 [原则示例](https://github.com/fxri-net/playbook/blob/main/skills/fxri-code-profile-restore/./references/principles.md)。兄弟技能未安装时，从技能包源目录或安装清单读取同名技能；反例均为示例、非穷举、不参与判定。
 
 ## 规则
 
@@ -119,6 +119,8 @@ title: 设计还原规范
 - **反例**：凭窄窗截图或布局类名成立即声明移动端适配完成。
 
 ## 检查清单
+
+以下为快速核对，判据以正文规则为准。
 
 - [ ] 字段口径以接口文档为准，冲突处已记录
 - [ ] 未自造设计稿缺失的图片与背景图

@@ -4,9 +4,9 @@ title: 接口契约与数据展示规范
 
 # 接口契约与数据展示规范
 
-> 技能：`fxri-code-profile-display`　类型：profile　版本：0.1.7
+> 技能：`fxri-code-profile-display`　类型：profile　版本：0.1.8
 
-> 本技能版本 0.1.7（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致即说明会话上下文已过期。
+> 本技能版本 0.1.8（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
 
 把接口数据呈现到界面：决定码值怎么映射、选项从哪里取、契约不符时以谁为准。
 
@@ -25,7 +25,7 @@ title: 接口契约与数据展示规范
 
 ## 通用说明
 
-部分规则带「适用前提」与「项目无对应物」两段（第 1、4 条两段齐全，第 5 条只标适用前提），前提不成立即整条跳过；未标注者为通用要求。映射表、字典接口与响应拦截器的具体形态见 [适配表](https://github.com/fxri-net/playbook/blob/main/skills/fxri-code-profile-display/./references/adapters.md)，示例与反例见 [原则示例](https://github.com/fxri-net/playbook/blob/main/skills/fxri-code-profile-display/./references/principles.md)。
+部分规则带「适用前提」与「项目无对应物」两段（第 1、4 条两段齐全，第 5 条只标适用前提），前提不成立即整条跳过；未标注者为通用要求。映射表、字典接口与响应拦截器的具体形态见 [适配表](https://github.com/fxri-net/playbook/blob/main/skills/fxri-code-profile-display/./references/adapters.md)，示例与反例见 [原则示例](https://github.com/fxri-net/playbook/blob/main/skills/fxri-code-profile-display/./references/principles.md)。兄弟技能未安装时，从技能包源目录或安装清单读取同名技能；反例均为示例、非穷举、不参与判定。
 
 ## 规则
 
@@ -60,6 +60,8 @@ title: 接口契约与数据展示规范
 - **反例**：照类型声明写多层取值，运行时该层为空，列表恒空且无任何报错。
 
 ## 检查清单
+
+以下为快速核对，判据以正文规则为准。
 
 - [ ] 页面未直出码值，码值均有映射且带兜底
 - [ ] 选项来源按「复用 → 字典接口 → 问人」顺序确认

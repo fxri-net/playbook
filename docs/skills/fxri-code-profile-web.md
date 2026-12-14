@@ -4,9 +4,9 @@ title: 前端通用规范
 
 # 前端通用规范
 
-> 技能：`fxri-code-profile-web`　类型：profile　版本：0.1.11
+> 技能：`fxri-code-profile-web`　类型：profile　版本：0.1.12
 
-> 本技能版本 0.1.11（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致即说明会话上下文已过期。
+> 本技能版本 0.1.12（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
 
 与语言、框架无关的前端写法约定：只放跨框架共性写法，组件与工具的具体形态下沉 references。
 
@@ -28,7 +28,7 @@ title: 前端通用规范
 
 ## 通用说明
 
-部分条目带「适用前提」与「项目无对应物」两段（第 16、18、19 条），前提不成立即整条跳过。组件、图标库、构建工具与 SDK 的具体形态见 [适配表](https://github.com/fxri-net/playbook/blob/main/skills/fxri-code-profile-web/./references/adapters.md)。
+部分条目带「适用前提」与「项目无对应物」两段（第 16、18、19 条），前提不成立即整条跳过。组件、图标库、构建工具与 SDK 的具体形态见 [适配表](https://github.com/fxri-net/playbook/blob/main/skills/fxri-code-profile-web/./references/adapters.md)。兄弟技能未安装时，从技能包源目录或安装清单读取同名技能；反例均为示例、非穷举、不参与判定。
 
 ## 规则
 
@@ -129,6 +129,8 @@ title: 前端通用规范
 第三方 SDK 取值与整页刷新依赖项目现状，含「适用前提」与「项目无对应物」两段，条文与反例见 [第三方 SDK](https://github.com/fxri-net/playbook/blob/main/skills/fxri-code-profile-web/./references/principles.md#第三方-sdk-的取值与坐标系) 与 [整页刷新](https://github.com/fxri-net/playbook/blob/main/skills/fxri-code-profile-web/./references/principles.md#整页刷新覆盖页面级数据)。
 
 ## 检查清单
+
+以下为快速核对，判据以正文规则为准。
 
 - [ ] 共享工具函数沿用项目已有前缀
 - [ ] 每个变量有独立简短注释
