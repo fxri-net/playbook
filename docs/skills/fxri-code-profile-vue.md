@@ -4,9 +4,9 @@ title: Vue 前端规范
 
 # Vue 前端规范
 
-> 技能：`fxri-code-profile-vue`　类型：profile　版本：0.1.7
+> 技能：`fxri-code-profile-vue`　类型：profile　版本：0.1.8
 
-> 本技能版本 0.1.7（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致即说明会话上下文已过期。
+> 本技能版本 0.1.8（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致即说明会话上下文已过期。
 
 Vue 3 的落地写法：负责组件、脚本、注释与状态组织，共享前端约定由 `fxri-code-profile-web` 承接。
 

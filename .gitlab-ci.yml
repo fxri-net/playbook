@@ -16,7 +16,8 @@ variables:
 test:
   stage: test
   script:
-    - node scripts/verify.mjs
+    # 文档站构建由 pages 作业单独承担，校验作业用 --skip-docs 消除重复构建
+    - node scripts/verify.mjs --skip-docs
 
 pages:
   stage: pages
