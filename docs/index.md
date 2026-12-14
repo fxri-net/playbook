@@ -54,7 +54,7 @@ features:
 
 ```bash
 pnpm add -g @fxri/toolkit
-toolkit skill install
+toolkit skill install --source ./playbook
 ```
 
 只想先看内容，可以直接浏览[技能目录](./catalog)。

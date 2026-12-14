@@ -83,7 +83,13 @@ const STATIC_NAV = [
 
 // 侧栏头部：导航之外的固定分组，技能分组插在其后
 const SIDEBAR_HEAD = [
-  { text: "开始", items: [{ text: "快速开始", link: "/quick-start" }] },
+  {
+    text: "开始",
+    items: [
+      { text: "首页", link: "/" },
+      { text: "快速开始", link: "/quick-start" },
+    ],
+  },
   {
     text: "技能",
     items: [
@@ -100,7 +106,6 @@ const SIDEBAR_TAIL = [
     items: [
       { text: "档案总览", link: "/profiles" },
       { text: "隐私与安全", link: "/privacy" },
-      { text: "贡献指南", link: "/contributing" },
     ],
   },
   {
@@ -116,6 +121,7 @@ const SIDEBAR_TAIL = [
     items: [
       { text: "常见问题", link: "/faq" },
       { text: "更新日志", link: "/changelog" },
+      { text: "贡献指南", link: "/contributing" },
     ],
   },
 ]
