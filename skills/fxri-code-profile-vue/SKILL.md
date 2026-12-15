@@ -1,9 +1,9 @@
 ---
 name: fxri-code-profile-vue
-description: Vue 3 规范：Vue 3 工程里组件、脚本、注释与状态组织的落地写法。只要本次编写或评审 Vue 3 代码，就默认加载；用户没点名 Vue 规范也算。进入后按首屏分诊取用，没有对应条款直接退出，不必读完。不适用于与 Vue 3 无关的前端通用写法。
+description: Vue 3 规范：Vue 3 工程里组件、脚本、注释与状态组织的落地写法。只要本次编写或评审 Vue 3 代码，就默认加载；用户没点名 Vue 规范也算。进入后按首屏分诊取用，没有对应条款直接退出，不必读完。不适用于：与 Vue 3 无关的前端通用写法。
 license: MIT
 metadata:
-  version: "0.1.9"
+  version: "0.1.10"
   tier: optional
   scope: [vue]
   triggers: ["Vue 规范", "状态三分类", "enums datas elems", "Defines", "AxiosParse", "SFC 顺序", "script setup 顺序", "固定前置注释", "JSDoc", "prettier 格式化", "组件 ref", "defineExpose", "列表容器数据源", "表单状态机"]
@@ -16,7 +16,7 @@ metadata:
 
 # Vue 前端规范
 
-> 本技能版本 0.1.9（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
+> 本技能版本 0.1.10（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
 
 Vue 3 的落地写法：负责组件、脚本、注释与状态组织，共享前端约定由 `fxri-code-profile-web` 承接。本技能是团队 Vue 3 落地口径，适用于使用 enums/datas/elems 与 Defines/AxiosParse 体系的项目；不适用时按项目实际写法调整。
 
