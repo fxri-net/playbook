@@ -26,6 +26,7 @@
 | C-8 | 破坏性变更须附迁移说明 | 改名 / 改归属 / 改字段 / 调目录时：同批新增 `docs/migrations/<版本>.md`，含对照表、升级动作、下游提示 | common | [common.md](./common.md) |
 | C-9 | 单一真源 | 写技能清单与版本时：只以 `skills.json` 为真源，目录页由 `pnpm catalog` 生成、不手改 | common | [common.md](./common.md)、`scripts/gen-catalog.mjs` |
 | C-10 | 多方一致 | 改技能时：清单、frontmatter、正文版本行与 references 可达四者一致，由 `validate.mjs` 与 `catalog:check` 守护 | common | [common.md](./common.md)、`scripts/validate.mjs` |
+| C-11 | 发版入口与派生 | 发版时：入口、派生同步与门禁以 AGENTS.md「本仓发版入口与派生」节为单一真源，技能与工具按此读取，不另写命令 | common | [AGENTS.md](../../AGENTS.md) |
 
 ## 三、用法说明
 
