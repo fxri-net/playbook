@@ -4,9 +4,9 @@ title: 构建与质量规范
 
 # 构建与质量规范
 
-> 技能：`fxri-code-profile-build`　类型：profile　版本：0.1.9
+> 技能：`fxri-code-profile-build`　类型：profile　版本：0.1.10
 
-> 本技能版本 0.1.9（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
+> 本技能版本 0.1.10（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
 
 构建与质量规范：治理构建告警、聚合导出依赖、质量门强度与接口契约生成的边界。
 

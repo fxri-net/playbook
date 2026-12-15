@@ -4,9 +4,9 @@ title: 设计还原规范
 
 # 设计还原规范
 
-> 技能：`fxri-code-profile-restore`　类型：profile　版本：0.1.7
+> 技能：`fxri-code-profile-restore`　类型：profile　版本：0.1.8
 
-> 本技能版本 0.1.7（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
+> 本技能版本 0.1.8（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
 
 按设计稿实现或核对页面：确定取值依据、素材来源与还原程度的操作规范。
 

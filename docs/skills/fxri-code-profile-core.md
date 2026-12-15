@@ -4,9 +4,9 @@ title: 编码核心规范
 
 # 编码核心规范
 
-> 技能：`fxri-code-profile-core`　类型：profile　版本：0.1.7
+> 技能：`fxri-code-profile-core`　类型：profile　版本：0.1.8
 
-> 本技能版本 0.1.7（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
+> 本技能版本 0.1.8（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
 
 跨端核心层：只放与语言、框架无关的取舍准则，判断哪些必须统一、哪些可按场景取舍。
 
