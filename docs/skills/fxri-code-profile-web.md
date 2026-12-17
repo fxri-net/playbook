@@ -4,9 +4,9 @@ title: 前端通用规范
 
 # 前端通用规范
 
-> 技能：`fxri-code-profile-web`　类型：profile　版本：0.1.13
+> 技能：`fxri-code-profile-web`　类型：profile　版本：0.1.14
 
-> 本技能版本 0.1.13（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
+> 本技能版本 0.1.14（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
 
 与语言、框架无关的前端写法约定：只放跨框架共性写法，组件与工具的具体形态下沉 references。
 

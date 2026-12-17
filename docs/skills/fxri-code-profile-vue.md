@@ -4,9 +4,9 @@ title: Vue 前端规范
 
 # Vue 前端规范
 
-> 技能：`fxri-code-profile-vue`　类型：profile　版本：0.1.10
+> 技能：`fxri-code-profile-vue`　类型：profile　版本：0.1.11
 
-> 本技能版本 0.1.10（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
+> 本技能版本 0.1.11（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
 
 Vue 3 的落地写法：负责组件、脚本、注释与状态组织，共享前端约定由 `fxri-code-profile-web` 承接。本技能是团队 Vue 3 落地口径，适用于使用 enums/datas/elems 与 Defines/AxiosParse 体系的项目；不适用时按项目实际写法调整。
 

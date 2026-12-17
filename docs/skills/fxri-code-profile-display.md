@@ -4,9 +4,9 @@ title: 接口契约与数据展示规范
 
 # 接口契约与数据展示规范
 
-> 技能：`fxri-code-profile-display`　类型：profile　版本：0.1.9
+> 技能：`fxri-code-profile-display`　类型：profile　版本：0.1.10
 
-> 本技能版本 0.1.9（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
+> 本技能版本 0.1.10（随 playbook 技能集分发）。被问版本时即报此值；与磁盘版本不一致时，先跑 `toolkit skill status --session`，重读落后技能即可继续；用户仍选择开新会话时再开。
 
 把接口数据呈现到界面：决定码值怎么映射、选项从哪里取、契约不符时以谁为准。
 
