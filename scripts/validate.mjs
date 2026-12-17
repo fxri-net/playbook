@@ -347,23 +347,23 @@ if (manifest && categories) {
   }
 }
 
-// 规范载体：v3 标记、C-1 / C-2 条目与演进记录
-const conventionsIndex = join(root, ".tasks", "conventions", "index.md")
+// 项目公约：当前载体标记、C-1 / C-2 条目与演进记录
+const conventionsIndex = join(root, ".toolkit", "charter", "index.md")
 if (!existsSync(conventionsIndex)) {
-  fail(".tasks/conventions/index.md", "缺少规范载体索引")
+  fail(".toolkit/charter/index.md", "缺少项目公约索引")
 } else {
   const index = readFileSync(conventionsIndex, "utf8")
-  if (!/<!--\s*toolkit-conventions:\s*v3(?:\.0)?\s*-->/.test(index)) fail(".tasks/conventions/index.md", "缺少 v3 形态标记")
+  if (!/<!--\s*toolkit-charter:\s*v1\.0\s*-->/.test(index)) fail(".toolkit/charter/index.md", "缺少 v1.0 载体标记")
   for (const id of ["C-1", "C-2"]) {
-    if (!index.includes(`| ${id} |`)) fail(".tasks/conventions/index.md", `缺少规范 ${id}`)
+    if (!index.includes(`| ${id} |`)) fail(".toolkit/charter/index.md", `缺少规范 ${id}`)
   }
-  const common = join(root, ".tasks", "conventions", "common.md")
-  if (!existsSync(common)) fail(".tasks/conventions/common.md", "缺少 common 分册")
-  const history = join(root, ".tasks", "conventions", "history.md")
-  if (!existsSync(history)) fail(".tasks/conventions/history.md", "缺少演进记录")
+  const common = join(root, ".toolkit", "charter", "common.md")
+  if (!existsSync(common)) fail(".toolkit/charter/common.md", "缺少 common 分册")
+  const history = join(root, ".toolkit", "charter", "history.md")
+  if (!existsSync(history)) fail(".toolkit/charter/history.md", "缺少演进记录")
   else {
     const historyText = readFileSync(history, "utf8")
-    for (const id of ["C-1", "C-2"]) if (!historyText.includes(`| ${id} |`)) fail(".tasks/conventions/history.md", `缺少 ${id} 的演进记录`)
+    for (const id of ["C-1", "C-2"]) if (!historyText.includes(`| ${id} |`)) fail(".toolkit/charter/history.md", `缺少 ${id} 的演进记录`)
   }
 }
 
