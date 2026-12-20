@@ -3,7 +3,7 @@ layout: home
 # 首页无正文 h1，显式给 title 避免浏览器标签出现「方弦实践集 - 方弦实践集」重复
 title: 把团队规范变成 AI 能直接执行的技能
 
-heroAside:
+heroCard:
   component: FxHeroCard
 
 hero:
