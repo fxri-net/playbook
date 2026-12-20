@@ -27,6 +27,8 @@
 | C-9 | 单一真源 | 写技能清单与版本时：只以 `skills.json` 为真源，目录页由 `pnpm catalog` 生成、不手改 | common | [common.md](./common.md)、`scripts/gen-catalog.mjs` |
 | C-10 | 多方一致 | 改技能时：清单、frontmatter、正文版本行与 references 可达四者一致，由 `validate.mjs` 与 `catalog:check` 守护 | common | [common.md](./common.md)、`scripts/validate.mjs` |
 | C-11 | 发版入口与派生 | 发版时：入口、派生同步与门禁以 AGENTS.md「本仓发版入口与派生」节为单一真源，技能与工具按此读取，不另写命令 | common | [AGENTS.md](../../AGENTS.md) |
+| C-12 | 常用词优先 | 写技能正文时：面向人的说明优先用常用词，自造术语首次出现给定义并登记，概念名同时给别名；细则见概念「常用词优先」 | common | [common.md](./common.md) |
+| C-13 | 发布面边界 | 写变更集与发布说明时：用户可见变化进用户分组，本仓开发侧变化进主日志维护者分组，不混入用户条目；细则见概念「发布面边界」 | common | [common.md](./common.md) |
 
 ## 三、用法说明
 
