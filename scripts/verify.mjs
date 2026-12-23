@@ -1,4 +1,4 @@
-// 聚合门禁：结构校验（含敏感扫描与 catalog 一致性）→ 变更集与 CHANGELOG 镜像 → 文档站构建（含死链检查）→ 文档站全量校验（主题 / 导航 / 产物 / 标题）
+// 聚合门禁：结构校验（含敏感扫描与 catalog 一致性）→ 技能规范校验 → 变更集与 CHANGELOG 镜像 → 文档站构建（含死链检查）→ 文档站全量校验（主题 / 导航 / 产物 / 标题）
 // 本地与 CI 共用本脚本，不在 CI 配置里另写步骤枚举
 // 参数语义（可组合）：
 //   --skip-docs 跳过全部文档站步骤（文档站构建与文档站全量校验），供 CI 拆出独立的 docs:build 作业
@@ -18,6 +18,7 @@ const full = flags.has("--full")
 // 步骤清单：顺序有依赖（校验先于构建），任一步失败即中止
 const steps = [
   { label: "结构校验（含敏感扫描与 catalog 一致性）", command: process.execPath, args: ["scripts/validate.mjs"] },
+  { label: "技能规范校验（toolkit skill lint）", command: process.execPath, args: ["scripts/toolkit.mjs", "skill", "lint", "skills"] },
   { label: "变更集规范（.changeset）", command: process.execPath, args: ["scripts/check-changeset.mjs"] },
   { label: "CHANGELOG 镜像一致（toolkit release mirror --check）", command: process.execPath, args: ["scripts/check-changelog-doc.mjs"] },
   { label: "文档站构建（含死链检查）", command: "pnpm", args: ["docs:build"], shell: isWindows, skip: skipDocs ? "--skip-docs" : "" },
