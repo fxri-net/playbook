@@ -30,7 +30,7 @@
       "type": "profile",
       "title": "Vue 前端规范",
       "summary": "Vue 3 工程里组件、脚本、注释与状态组织的落地写法：格式化、状态三分类、Defines 与 AxiosParse、文件与 SFC 顺序、固定注释与 JSDoc，以及 ref 片段感知、getter 暴露、数据源容器与表单状态机。",
-      "version": "0.1.11",
+      "version": "0.1.12",
       "requires": [
         "fxri-code-profile-web"
       ]
