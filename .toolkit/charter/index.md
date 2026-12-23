@@ -25,10 +25,10 @@
 | C-7 | 描述与触发 | 写技能描述时：按域准入四段式（域定义 / 准入 / 退出 / 唯一排除），准入含用户未点名但交付落域的情形，排除 ≤1；依赖缺失的跳过声明写正文 | common | [common.md](./common.md) |
 | C-8 | 破坏性变更须附迁移说明 | 改名 / 改归属 / 改字段 / 调目录时：同批新增 `docs/migrations/<版本>.md`，含对照表、升级动作、下游提示 | common | [common.md](./common.md) |
 | C-9 | 单一真源 | 写技能清单与版本时：只以 `skills.json` 为真源，目录页由 `pnpm catalog` 生成、不手改 | common | [common.md](./common.md)、`scripts/gen-catalog.mjs` |
-| C-10 | 多方一致 | 改技能时：清单、frontmatter、正文版本行与 references 可达四者一致，由 `validate.mjs` 与 `catalog:check` 守护 | common | [common.md](./common.md)、`scripts/validate.mjs` |
+| C-10 | 多面一致 | 改技能时：清单、frontmatter、正文版本行与 references 可达四者一致，由 `validate.mjs` 与 `catalog:check` 守护 | common | [common.md](./common.md)、`scripts/validate.mjs` |
 | C-11 | 发版入口与派生 | 发版时：入口、派生同步与门禁以 AGENTS.md「本仓发版入口与派生」节为单一真源，技能与工具按此读取，不另写命令 | common | [AGENTS.md](../../AGENTS.md) |
 | C-12 | 常用词优先 | 写技能正文时：面向人的说明优先用常用词，自造术语首次出现给定义并登记，概念名同时给别名；细则见概念「常用词优先」 | common | [common.md](./common.md) |
-| C-13 | 发布面边界 | 写变更集与发布说明时：用户可见变化进用户分组，本仓开发侧变化进主日志维护者分组，不混入用户条目；细则见概念「发布面边界」 | common | [common.md](./common.md) |
+| C-13 | 发布面边界 | 写变更集与发布说明时：用户可见变化进用户分组，本仓开发侧变化进主日志维护者分组，不混入用户条目；两层均保留具体变化与可验证数据，只限制无价值内部信息；细则见概念「发布面边界」 | common | [common.md](./common.md) |
 
 ## 三、用法说明
 
@@ -36,4 +36,4 @@
 - **本项目约定**：单端项目（任务 `scope` 取值 `playbook`），规范全归 `common`，不设端分册与分类标签分册。
 - **与技能的关系**：本载体是提炼技能时的唯一判据来源；技能正文与本载体冲突时，以本载体为准并同批修正技能。
 - **载体规划**：当前 8 条仍在单文件维护；条文达到 10 条时限时拆分——`common.md` 保留 C-1 / C-2 / C-8（任务区卫生与变更管理），新建 `skills.md` 承载 C-3～C-7（技能治理），索引「归属」列同步改为对应分册，并在 `history.md` 追加迁移记录。
-- **读写与维护**：读面与读写判定、写入归属、语义修订与退休流程一律见全局技能 `fxri-plan-task` 的 conventions-spec，本载体不另述。
+- **读写与维护**：读面与读写判定、写入归属、语义修订与退休流程一律见全局技能 `fxri-plan-task` 的 charter-spec，本载体不另述。
